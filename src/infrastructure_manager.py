@@ -3,12 +3,7 @@ import boto3
 import logging
 
 class InfrastructureManager:
-    """Manages cloud infrastructure deployment and scaling.
-    
-    Attributes:
-        ec2_client: AWS EC2 client for managing instances.
-        s3_client: AWS S3 client for managing storage.
-    """
+
     
     def __init__(self):
         self.ec2_client = boto3.client('ec2', region_name='us-east-1')
